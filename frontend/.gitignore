@@ -26,3 +26,22 @@ dist-ssr
 .env
 .env.*
 !.env.example
+
+node_modules/
+.env
+.env.*
+!.env.example
+logs/
+uploads/
+dist/
+build/
+coverage/
+.DS_Store
+*.log
+.vscode/
+.idea/
+.postman/
+
+COMP3123 Assignment 02 - Employee Management API-1/
+postman/globals/
+postman/environments/
