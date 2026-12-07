@@ -112,7 +112,7 @@ MongoDB is not accessed directly by the frontend.
 ### Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/101394035_comp3123_assignment2_reactjs.git
+git clone https://github.com/nicolediamantino/101394035_comp3123_assignment2_reactjs.git
 
 cd 101394035_comp3123_assignment2_reactjs
 ```
