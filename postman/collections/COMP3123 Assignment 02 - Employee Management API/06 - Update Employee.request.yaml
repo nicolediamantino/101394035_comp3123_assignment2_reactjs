@@ -1,0 +1,40 @@
+$kind: http-request
+url: "{{baseUrl}}/api/v1/emp/employees/{{employeeId}}"
+method: PUT
+body:
+  type: formdata
+  content:
+    - type: text
+      key: first_name
+      value: Emma
+    - type: text
+      key: last_name
+      value: Johnson
+    - type: text
+      key: email
+      value: "{{employeeEmail}}"
+    - type: text
+      key: position
+      value: Senior Software Developer
+    - type: text
+      key: salary
+      value: "85000"
+    - type: text
+      key: date_of_joining
+      value: 2026-10-16
+    - type: text
+      key: department
+      value: Engineering
+    - type: file
+      key: profile_picture
+      src: []
+      disabled: true
+auth:
+  type: bearer
+  credentials:
+    token: "{{token}}"
+scripts:
+  - type: afterResponse
+    code: pm.test('HTTP 200', () => pm.response.to.have.status(200));
+    language: text/javascript
+order: 7000

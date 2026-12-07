@@ -1,0 +1,13 @@
+$kind: http-request
+url: "{{baseUrl}}/api/v1/user/signup"
+method: POST
+body:
+  type: json
+  content: '{"username": "{{username}}", "password": "{{password}}", "email": "{{email}}"}'
+auth:
+  type: noauth
+scripts:
+  - type: afterResponse
+    code: pm.test('HTTP 201', () => pm.response.to.have.status(201));
+    language: text/javascript
+order: 2000

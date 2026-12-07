@@ -1,0 +1,10 @@
+$kind: collection
+description: Run in order. Select a local JPEG, PNG or WebP under 2 MB in profile_picture before creating. Enable file row on update to replace image. Clear token before sharing. Fictional test credentials only.
+variables:
+  baseUrl: http://localhost:3000
+  token: ""
+  employeeId: ""
+  username: assignment2_postman
+  email: assignment2_postman@example.com
+  password: TestOnly2026!
+  employeeEmail: ""

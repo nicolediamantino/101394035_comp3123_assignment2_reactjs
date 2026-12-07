@@ -1,0 +1,14 @@
+$kind: http-request
+url: "{{baseUrl}}/api/v1/emp/employees?eid={{employeeId}}"
+method: DELETE
+queryParams:
+  eid: "{{employeeId}}"
+auth:
+  type: bearer
+  credentials:
+    token: "{{token}}"
+scripts:
+  - type: afterResponse
+    code: pm.test('HTTP 204', () => pm.response.to.have.status(204));
+    language: text/javascript
+order: 12000
